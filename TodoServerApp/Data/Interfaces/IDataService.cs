@@ -2,6 +2,6 @@
 {
     public interface IDataService
     {
-        Task<IEnumerable<TaskItem>> GetTaskItems();
+        Task<IEnumerable<TaskItem>> GetTaskItemsAsync();
     }
 }
